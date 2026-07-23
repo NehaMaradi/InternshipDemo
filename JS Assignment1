@@ -1,0 +1,40 @@
+1.html:
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>Sum is <span id="showSum"></span></p>
+    <p>Diff is <span id="showDiff"></span></p>
+    <p>Factorial is <span id="showFactorial"></span></p>
+    <script src="calc1.js"></script>
+</body>
+</html>
+
+calc1.js:
+
+function calculator() {
+    let n1 = 8;
+    let n2 = 4;
+
+    // Sum and Difference
+    let sum1 = n1 + n2;
+    let diff1 = n1 - n2;
+
+    // Factorial of n1
+    let fact = 1;
+    for (let i = n1; i >= 1; i--) {
+        fact = fact * i;
+    }
+
+    // Display results on the page
+    document.getElementById("showSum").textContent = sum1;
+    document.getElementById("showDiff").textContent = diff1;
+    document.getElementById("showFactorial").textContent = fact;
+}
+
+calculator();
